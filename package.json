@@ -1,0 +1,62 @@
+{
+  "name": "@your-org/directus-auth-components",
+  "version": "1.0.0",
+  "description": "Complete Directus authentication components with GSAP animations",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./components/*": {
+      "types": "./dist/components/*.d.ts",
+      "import": "./dist/components/*.js"
+    },
+    "./composables/*": {
+      "types": "./dist/composables/*.d.ts",
+      "import": "./dist/composables/*.js"
+    },
+    "./utils/*": {
+      "types": "./dist/utils/*.d.ts",
+      "import": "./dist/utils/*.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src"
+  ],
+  "scripts": {
+    "build": "vue-tsc && vite build",
+    "dev": "vite build --watch",
+    "typecheck": "vue-tsc --noEmit"
+  },
+  "peerDependencies": {
+    "@vueuse/core": "^10.0.0",
+    "vee-validate": "^4.12.0",
+    "zod": "^3.22.0",
+    "@vee-validate/zod": "^4.12.0",
+    "vue": "^3.3.0",
+    "gsap": "^3.12.0",
+    "vue-sonner": "^1.0.0",
+    "nuxt": "^3.0.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.4",
+    "typescript": "^5.4.2",
+    "vite": "^5.1.6",
+    "vue-tsc": "^2.0.6"
+  },
+  "keywords": [
+    "directus",
+    "auth",
+    "vue",
+    "nuxt",
+    "components",
+    "gsap",
+    "animations",
+    "shadcn-vue"
+  ]
+}
